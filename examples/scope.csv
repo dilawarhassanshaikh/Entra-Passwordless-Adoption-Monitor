@@ -1,0 +1,11 @@
+id,cohort,provider,sms_voice_in_scope
+u01,feb,microsoft,yes
+u02,feb,microsoft,yes
+u03,feb,microsoft,no
+u04,feb,unknown,unknown
+u05,jul,microsoft,yes
+u06,feb,customer,yes
+u07,unknown,unknown,unknown
+u08,feb,microsoft,yes
+u09,feb,microsoft,no
+u10,jul,unknown,unknown

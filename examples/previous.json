@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "complete": true,
+  "synthetic": true,
+  "tenant": "fictional-tenant",
+  "cohort": "pilot-demo",
+  "collectedAt": "2026-12-19T12:00:00Z",
+  "users": [
+    {
+      "id": "u01",
+      "userPrincipalName": "maya@contoso.example",
+      "department": "Finance",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u02",
+      "userPrincipalName": "ravi@contoso.example",
+      "department": "Operations",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u03",
+      "userPrincipalName": "asha@contoso.example",
+      "department": "Engineering",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u04",
+      "userPrincipalName": "noor@contoso.example",
+      "department": "Engineering",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u05",
+      "userPrincipalName": "tariq@contoso.example",
+      "department": "IT",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u06",
+      "userPrincipalName": "sara@contoso.example",
+      "department": "Sales",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u07",
+      "userPrincipalName": "sam@contoso.example",
+      "department": "Finance",
+      "userType": "Guest",
+      "accountEnabled": true
+    },
+    {
+      "id": "u08",
+      "userPrincipalName": "leena@contoso.example",
+      "department": "Operations",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u09",
+      "userPrincipalName": "imran@contoso.example",
+      "department": "IT",
+      "userType": "Member",
+      "accountEnabled": false
+    },
+    {
+      "id": "u10",
+      "userPrincipalName": "ali@contoso.example",
+      "department": "IT",
+      "userType": "Guest",
+      "accountEnabled": true
+    },
+    {
+      "id": "u11",
+      "userPrincipalName": "eva@contoso.example",
+      "department": "Sales",
+      "userType": "Member",
+      "accountEnabled": true
+    },
+    {
+      "id": "u12",
+      "userPrincipalName": "zoe@contoso.example",
+      "department": "IT",
+      "userType": "Member",
+      "accountEnabled": true
+    }
+  ],
+  "registration": [
+    {
+      "id": "u01",
+      "methodsRegistered": [
+        "mobilePhone"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": false
+    },
+    {
+      "id": "u02",
+      "methodsRegistered": [
+        "mobilePhone",
+        "microsoftAuthenticatorPush"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": true
+    },
+    {
+      "id": "u03",
+      "methodsRegistered": [
+        "mobilePhone"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": false
+    },
+    {
+      "id": "u04",
+      "methodsRegistered": [
+        "passwordlessMicrosoftAuthenticator"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": true,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": true
+    },
+    {
+      "id": "u05",
+      "methodsRegistered": [
+        "mobilePhone"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": true,
+      "isMfaCapable": true,
+      "isSsprCapable": false
+    },
+    {
+      "id": "u06",
+      "methodsRegistered": [
+        "mobilePhone"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": true
+    },
+    {
+      "id": "u08",
+      "methodsRegistered": [
+        "mobilePhone"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": true
+    },
+    {
+      "id": "u09",
+      "methodsRegistered": [
+        "mobilePhone"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": false
+    },
+    {
+      "id": "u10",
+      "methodsRegistered": [
+        "passKeyDeviceBoundAuthenticator"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": true,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": true
+    },
+    {
+      "id": "u11",
+      "methodsRegistered": [
+        "unknownFutureValue"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": false,
+      "isMfaCapable": true,
+      "isSsprCapable": false
+    },
+    {
+      "id": "u12",
+      "methodsRegistered": [
+        "certificateBasedAuthentication"
+      ],
+      "lastUpdatedDateTime": "2026-12-19T11:00:00Z",
+      "isPasswordlessCapable": false,
+      "isAdmin": true,
+      "isMfaCapable": true,
+      "isSsprCapable": true
+    }
+  ],
+  "usage": {
+    "complete": false,
+    "users": []
+  },
+  "policy": {
+    "collected": true,
+    "migrationState": "migrationComplete",
+    "campaignState": "default",
+    "methods": [
+      {
+        "method": "Fido2",
+        "state": "enabled",
+        "includeTargets": 1,
+        "excludeTargets": 1
+      },
+      {
+        "method": "Sms",
+        "state": "enabled",
+        "includeTargets": 2,
+        "excludeTargets": 1
+      }
+    ],
+    "conditionalAccess": [
+      {
+        "name": "Pilot: require phishing-resistant strength",
+        "state": "enabledForReportingButNotEnforced",
+        "strength": "Phishing-resistant MFA",
+        "grantControls": [],
+        "includeGroups": 1,
+        "excludeGroups": 1
+      }
+    ]
+  }
+}

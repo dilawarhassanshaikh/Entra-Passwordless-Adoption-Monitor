@@ -1,0 +1,8 @@
+private-output/
+private-*/
+*.pyc
+__pycache__/
+.env
+*.log
+
+demo-output/
