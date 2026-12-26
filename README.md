@@ -52,7 +52,7 @@ PowerShell 7 with Microsoft Graph Authentication SDK:
 Install-Module Microsoft.Graph.Authentication -Scope CurrentUser
 ./scripts/Collect-EntraSnapshot.ps1 -TenantId '<tenant-guid>' -GroupId '<pilot-group-guid>' -OutputPath './private-output/week1.json'
 ```
-Omit GroupId only for an approved whole-tenant assessment. Add `-IncludePolicies` for configuration inventory and optionally `-SignInDays 7` for recent usage. Graph sign-in collection is potentially high volume; start with short windows and review licensing, retention and permissions. This prototype supports global cloud delegated access, not sovereign or external customer tenants. Do not grant write scopes.
+Omit GroupId only for an approved whole-tenant assessment. For a group assessment, the collector reads the tenant user and registration collections and filters locally against the approved transitive group roster; it stores only that roster and matching registration records. Add `-IncludePolicies` for configuration inventory and optionally `-SignInDays 7` for recent usage. Graph sign-in collection is potentially high volume; start with short windows and review licensing, retention and permissions. This prototype supports global cloud delegated access, not sovereign or external customer tenants. Do not grant write scopes.
 
 | Scope | Why |
 |---|---|
@@ -92,7 +92,7 @@ Read [the admin runbook](docs/RUNBOOK.md), including the rollout gates, manual n
 - An enabled method or CA policy name does not establish effective per-user policy, group exclusions, authentication strength combinations or device readiness. Validate with the Entra portal, policy scanner, What If, report-only and known pilot sign-ins.
 - Successful interactive logs only show observed recognized steps; retention/licensing and incomplete logging can hide activity. Missing logs do not establish non-use. Never treat a failed collection or unknown data as not registered.
 - Potential SMS/voice-only exposure is a planning signal, not a lockout forecast or proof of effective MFA. Check legacy MFA/SSPR, explicit exclusions, emergency access and customer-managed telecom.
-- Fixture tests validate the offline engine and report generation, not live Entra or Sentinel. Pilot on an authorized lab before customer production use. No live tenant test is claimed.
+- 13 Python tests validate the offline engine and report generation; a mock Graph PowerShell test validates paging, group filtering, policy and successful sign-in collection. Run it in a fresh PowerShell 7 process: `pwsh -NoProfile -File tests/Test-MockCollector.ps1`. Browser interaction tests verified the Contoso sample filters. No live Entra or Sentinel validation. Pilot on an authorized lab before customer production use. No live tenant test is claimed.
 
 ## Privacy and contribution
 
